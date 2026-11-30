@@ -1,0 +1,9 @@
+{
+  "label": "Vicharak Shrike Lite",
+  "SysClkMhz": 50,
+  "datasheet": "https://vicharak-in.github.io/shrike/hardware_overview.html",
+  "interface": "MicroPython (shrike.flash)",
+  "arch": "forgefpga",
+  "FPGAResources": {},
+  "group": "RENESAS"
+}

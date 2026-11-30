@@ -139,5 +139,11 @@
       "Arty-S7-25",
       "Cmod-A7-35T"
     ]
+  },
+  {
+    "type": "FORGEFPGA",
+    "boards": [
+      "Shrike-Lite"
+    ]
   }
 ]
