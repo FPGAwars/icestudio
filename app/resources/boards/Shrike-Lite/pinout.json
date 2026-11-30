@@ -1,0 +1,22 @@
+[
+  {"name": "clk", "value": "W0", "type": "input"},
+  {"name": "LED", "value": "GPIO16", "type": "inout"},
+  {"name": "GPIO0", "value": "GPIO0", "type": "inout"},
+  {"name": "GPIO1", "value": "GPIO1", "type": "inout"},
+  {"name": "GPIO2", "value": "GPIO2", "type": "inout"},
+  {"name": "GPIO3", "value": "GPIO3", "type": "inout"},
+  {"name": "GPIO4", "value": "GPIO4", "type": "inout"},
+  {"name": "GPIO5", "value": "GPIO5", "type": "inout"},
+  {"name": "GPIO6", "value": "GPIO6", "type": "inout"},
+  {"name": "GPIO7", "value": "GPIO7", "type": "inout"},
+  {"name": "GPIO8", "value": "GPIO8", "type": "inout"},
+  {"name": "GPIO9", "value": "GPIO9", "type": "inout"},
+  {"name": "GPIO10", "value": "GPIO10", "type": "inout"},
+  {"name": "GPIO11", "value": "GPIO11", "type": "inout"},
+  {"name": "GPIO12", "value": "GPIO12", "type": "inout"},
+  {"name": "GPIO13", "value": "GPIO13", "type": "inout"},
+  {"name": "GPIO14", "value": "GPIO14", "type": "inout"},
+  {"name": "GPIO15", "value": "GPIO15", "type": "inout"},
+  {"name": "GPIO17", "value": "GPIO17", "type": "inout"},
+  {"name": "GPIO18", "value": "GPIO18", "type": "inout"}
+]
