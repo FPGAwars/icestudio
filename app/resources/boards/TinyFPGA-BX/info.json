@@ -11,5 +11,8 @@
     "brams": 32
   },
   "arch": "ice40",
-  "group": "LP8K"
+  "group": "LP8K",
+  "apio": {
+    "board": "tinyfpga-bx"
+  }
 }
